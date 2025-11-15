@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Multimodal Voice Assistant",
+  "description": "An application showcasing real-time voice conversations with Gemini Live and voice-powered image editing with Gemini Flash Image. Users can have a natural conversation with an AI assistant or upload an image and modify it using spoken commands.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
